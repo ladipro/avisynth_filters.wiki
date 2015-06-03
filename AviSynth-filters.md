@@ -8,7 +8,7 @@ My camera sensor has dead pixels. I have used the [PixelPatcher Vegas filter](ht
 
 This is what I get when I record a video with the lens cap on.
 
-![Cap on](http://i352.photobucket.com/albums/r341/ladipro/cap_on.png)
+[![Cap on](http://i352.photobucket.com/albums/r341/ladipro/cap_on.png)](http://i352.photobucket.com/albums/r341/ladipro/cap_on.png)
 
 Going monochrome and applying a very steep luminosity curve yields this.
 
