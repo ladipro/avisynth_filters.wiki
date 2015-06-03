@@ -16,8 +16,8 @@ Going monochrome and applying a very steep luminosity curve yields this.
 
 Using this image as a dead pixel mask with the HealDeadPixels filter heals the original video.
 
-`LoadPlugin("HealDeadPixels.dll")`
-`HealDeadPixels("pixel_mask.png")`
+    LoadPlugin("HealDeadPixels.dll")
+    HealDeadPixels("pixel_mask.png")
 
 Here's a frame from an an actual real world video, before and after. Can you spot the bad pixels?
 
