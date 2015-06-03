@@ -18,10 +18,9 @@ Using this image as a dead pixel mask with the HealDeadPixels filter heals the o
 
 `
 LoadPlugin("HealDeadPixels.dll")
+
 HealDeadPixels("pixel_mask.png")
 `
-
-![Healed cap on](http://i352.photobucket.com/albums/r341/ladipro/cap_on_after.png)
 
 Here's a frame from an an actual real world video, before and after. Can you spot the bad pixels?
 
