@@ -26,7 +26,7 @@ Using this image as a dead pixel mask with the HealDeadPixels filter heals the o
 
 [![Video frame](http://i352.photobucket.com/albums/r341/ladipro/real_world.png)](http://i352.photobucket.com/albums/r341/ladipro/real_world.png)
 
-[![Healed video frame](http://i352.photobucket.com/albums/r341/ladipro/real_world_after.png)](http://i352.photobucket.com/albums/r341/ladipro/real_world_after.png)
+[![Healed video frame](http://i352.photobucket.com/albums/r341/ladipro/real_world_after2.png)](http://i352.photobucket.com/albums/r341/ladipro/real_world_after2.png)
 
 Just for fun, let's try an extreme dead pixel mask with a test video to see how the pixel interpolation works. Here's the mask.
 
