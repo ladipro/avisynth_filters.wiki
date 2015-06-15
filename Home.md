@@ -2,7 +2,7 @@ This repo contains filters for the AviSynth video processing tool.
 
 ## HealDeadPixels
 
-My camera sensor has dead pixels. I have used the [PixelPatcher Vegas filter](http://www.playtool.com/pages/pixelpatcher/pixelpatcher.html) for quite some time but I really want to move this to my import flow, which is based on AviSynth. This filter is an attempt to recreate the PixelPatcher functionality in the form of an AviSynth filter.
+My camera sensor has dead pixels (also known as "hot pixels"). I have used the [PixelPatcher Vegas filter](http://www.playtool.com/pages/pixelpatcher/pixelpatcher.html) for quite some time but I really want to move this to my import flow, which is based on AviSynth. This filter is an attempt to recreate the PixelPatcher functionality in the form of an AviSynth filter.
 
 ### Usage
 
