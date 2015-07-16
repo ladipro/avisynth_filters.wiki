@@ -2,7 +2,7 @@ One disadvantage of shooting in "non-raw" video formats is that the in-camera co
 
 ### Usage
 
-The filter exports one function `KelvinColorShift()` which takes a clip and two integers between 1000 and 10000. The first integer is the color temperature at which the clip was shot and the second one is the desired color temperature. For example, if a clip was shot on a sunny day but the camera was set to 4000 K by mistake, the script would look something like this.
+The filter exports one function `KelvinColorShift()` which takes a clip and two integers between 1000 and 10000. The first integer is the color temperature at which the clip was shot and the second one is the desired color temperature. For example, if the clip was shot on a sunny day but the camera was set to 4000 K by mistake, the script would look something like this.
 
     LoadPlugin("KelvinColorShift.dll")
     ConvertToRGB()
