@@ -2,7 +2,7 @@ My camera sensor has dead pixels (also known as "hot pixels"). I have used the [
 
 ### Usage
 
-The filter exports one function `HealDeadPixels()` which takes a clip and a path to an image file. All major image formats are supported, although png is probably the best choice here. The image must have the same dimensions as the video (e.g. 1920 x 1080). Each pixel in the image with at least one color component larger than 127 (in other words, each bright pixel in the image) will be considered dead and in the video its value will be interpolated using a small number of its non-dead neighbours. The function requires the clip to be in one of the RGB color spaces. Use `ConvertToRGB()` if needed.
+The filter exports one function `HealDeadPixels()` which takes a clip and path to an image file. All major image formats are supported, although png is probably the best choice here. The image must have the same dimensions as the clip (e.g. 1920 x 1080). Each pixel in the image with at least one color component larger than 127 (in other words, each bright pixel in the image) will be considered dead and in the video its value will be interpolated using a small number of its non-dead neighbours. The function requires the clip to be in one of the RGB color spaces. Use `ConvertToRGB()` if needed.
 
     LoadPlugin("HealDeadPixels.dll")
     ConvertToRGB()
